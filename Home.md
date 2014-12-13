@@ -10,8 +10,18 @@ It is a command-based desktop application that allows you to manage your GitHub 
 ### How it Works?
 Simply enter a command and hit 'Enter'. MyGitHubIssueTracker keeps track of its current state based on your actions. Each state is defined by the selected repository and selected issue in the selected repository. Different states support different sets of commands and some commands can mean different things across different states. The current state is indicated on the screen by the lines "Selected repository: xxx" and "Selected issue: xxx".
 ### Listing Repositories
-Simple. Just enter the command 'list' and you will see the list of repositories. Note that this deselects any currently selected repository and/or issue.
+Command: list  
+*Note: This deselects any currently selected repository and/or issue.
 ### Logging in and Authenticating
 When starting the program, you will be asked for your GitHub login credentials. Follow through as prompted with the corrent login details and you will see a list of your repositories. If the login fails, you will be prompted for login details again until login is successful. If you wish to exit the program without logging in, click on the close button. Upon successful login, you will see that no repository nor issue has been selected at this point of time.
 ### Selecting a Repository
-When no repository has been selected, type the number associated with the repository to be selected in the listing. An entry in the repository listing looks like this: 5. Repository Name. To select this repository, type 5 and hit 'Enter' and you will see more information about this selected repository. Note that this only works when no repository is selected.
+Command: <index number of repository in repository list>  
+*Note: This command is interpreted as selecting a repository only when no repository is selected, as indicated by "Selected repository: None".
+### Selecting an Issue
+Command: <index number of issue in repository's issue listing>  
+*Note: This is essentially the same as selecting a repository. However, a repository must be selected and no issue should be selected for this to be interpreted as selecting an issue. This is indicated by "Selected repository: repository name" and "Selected issue: None".
+### Deselecting Issue/Repository
+Command: back  
+*Note: Doing this when an issue is selected deselects the current issue and returns you to the currently selected repository. Doing this when a repository is selected but no issue is selected deselects the current repository and returns you to the list of repositories.
+### Exiting the Program
+Command: exit
