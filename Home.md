@@ -6,14 +6,15 @@ MyGitHubIssueTracker is a desktop application which allows you to manage your Gi
 * Create/Delete/Edit labels.(Same reasons as milestones)
 
 ### Official Information
-**Latest release:** V0.3  
+**Latest release:** V0.4  
 **Functionalities:** 
 * Navigating into and out of repositories and issues
-* Adding new issues(excluding milestone and labels)
+* Adding new issues(excluding milestones)
 * Closing issues
-* Editing issues(excluding milestones and labels) on a replacement(no appending) basis
+* Editing issues(excluding milestones) on a replacement(no appending) basis
 
 ## Updates
 * Includes of list of applicable labels for issues under the selected repository.
 * Includes list of labels assigned to the selected issue.
 * Includes label assignment when creating issues.
+* Basic logging feature to help developers with debugging.
