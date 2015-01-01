@@ -17,3 +17,4 @@ MyGitHubIssueTracker is a desktop application which allows you to manage your Gi
 * Users can now comment on issues(excludes editing of existing comments).
 * More consistent error messages.
 * (For developers) Standardised exception handling mechanism involving HTTP requests and JSON parsing.
+* (For developers) Standarised API format involving issue and repository names to reduce confusion and bugs.
