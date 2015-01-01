@@ -18,3 +18,4 @@ MyGitHubIssueTracker is a desktop application which allows you to manage your Gi
 * More consistent error messages.
 * (For developers) Standardised exception handling mechanism involving HTTP requests and JSON parsing.
 * (For developers) Standarised API format involving issue and repository names to reduce confusion and bugs.
+* Bug fixed: Program assumes user logs in and goes on to failed initialization when user enters wrong login credentials.
