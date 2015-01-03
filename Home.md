@@ -17,3 +17,4 @@ MyGitHubIssueTracker is a desktop application which allows you to manage your Gi
 ## Updates
 * Users can set milestones for issues.
 * Improved display of repository's issue list.
+* Improved listing of comments in issues.
